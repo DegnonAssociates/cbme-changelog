@@ -12,6 +12,7 @@ Entries before 2026-08-12 were reconstructed from the local git history.
 
 - Let pilot program admins review and merge eligible duplicate trainee records. Preserve saved assessment history, record the merge, and flag likely duplicates during roster uploads.
 - Show the most recently assessed, reported PGY on the pilot roster. Omit the default enrollment end date.
+- Generate omnibus PDFs when a trainee has assessments on different dates in the same PGY and season. Use the latest assessment date for that PDF slot and keep every assessment in the Data Hub.
 
 ## 2026-11-21
 
