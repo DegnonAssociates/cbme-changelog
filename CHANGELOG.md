@@ -4,6 +4,11 @@ Reverse chronological record of app features, updates, and bugfixes since creati
 
 Entries before 2026-08-12 were reconstructed from the local git history.
 
+## 2026-12-04
+
+- Let pilot program admins review and merge eligible duplicate trainee records. Preserve saved assessment history, record the merge, and flag likely duplicates during roster uploads.
+- Show the most recently assessed, reported PGY on the pilot roster. Omit the default enrollment end date.
+
 ## 2026-11-21
 
 - Connect the pilot release to production PostgreSQL over certificate-verified TLS and to private S3 storage. Keep uploads closed until a program is admitted, preserve assessment PGY, and process pilot reports in a separate queue.
